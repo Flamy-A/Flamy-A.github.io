@@ -277,6 +277,11 @@ p { line-height: normal; }
   object-fit: contain;
 }
 
+.work-logo-wide {
+  width: 130px;
+  height: 80px;
+}
+
 .additional-table tr { vertical-align: middle; }
 .additional-label-cell { width: 28%; padding: 16px; text-align: center; }
 .additional-copy { width: 72%; padding: 16px; }
@@ -346,6 +351,7 @@ p { line-height: normal; }
   .work-mark-cell { width: 28%; padding: 10px; }
   .work-copy { width: 72%; padding: 10px; }
   .work-logo { width: 82px; height: 82px; }
+  .work-logo-wide { width: 96px; height: 60px; }
   .additional-label-cell { width: 34%; padding: 10px; }
   .additional-copy { width: 66%; padding: 10px; }
   .additional-logo { width: 82px; height: 82px; }
